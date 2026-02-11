@@ -1,0 +1,14 @@
+{
+  "Java": ["java", "core java"],
+  "Advance Java": ["servelet","hibernete"],
+  "Spring Boot": ["spring boot", "springboot", "spring-boot"],
+  "Python": ["python"],
+  "Rust": ["rust"],
+  "Golang": ["go", "golang"],
+  "JavaScript": ["javascript", "js","MERN Stack"],
+  "Docker": ["docker"],
+  "AWS": ["aws", "amazon web services"],
+  "MySQL": ["sql","mysql"],
+  "postgreSQL": ["postgresql"],
+  "MongoDB": ["mongodb"]
+}
